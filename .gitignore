@@ -1,0 +1,13 @@
+# Data files
+*.csv
+*.parquet
+data/
+
+# Databricks
+.databricks/
+*.pyc
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
