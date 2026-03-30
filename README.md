@@ -160,11 +160,11 @@ Produces three analytical tables using Spark SQL window functions and aggregatio
 eu-energy-pipeline/
 │
 ├── notebooks/
-│   ├── 00_exploration.py          # Ad-hoc data discovery queries
-│   ├── 01_bronze_ingestion.py     # Raw → Bronze (3 tables)
-│   ├── 02_silver_cleaning.py      # Bronze → Silver (cleaning, filtering, joins)
-│   ├── 03_gold_aggregations.py    # Silver → Gold (business aggregations)
-│   └── 04_data_quality_checks.py  # Completeness, logic & freshness validation
+│   ├── 00_exploration.ipynb          # Ad-hoc data discovery queries
+│   ├── 01_bronze_ingestion.ipynb     # Raw → Bronze (3 tables)
+│   ├── 02_silver_cleaning.ipynb      # Bronze → Silver (cleaning, filtering, joins)
+│   ├── 03_gold_aggregations.ipynb    # Silver → Gold (business aggregations)
+│   └── 04_data_quality_checks.ipynb  # Completeness, logic & freshness validation
 │
 ├── docs/
 │   └── architecture.md            # Pipeline architecture diagram
